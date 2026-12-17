@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Tarjeta 3D colgante</title>
-<meta name="claude:search" content="Tarjeta 3D interactiva de YiaCarsu, con una foto de fondo, que cuelga de una cinta sobre fondo negro. Se jala con el dedo o el mouse, se suelta y rebota con física real; un toque la hace girar y muestra el reverso grabado. Se puede cambiar el texto, el color y poner una foto. También: lanyard 3D, gafete, credencial colgante, 3D card badge.">
+<meta name="claude:search" content="Tarjeta 3D interactiva de Chiquititalulutra, con una foto de fondo, que cuelga de una cinta sobre fondo negro. Se jala con el dedo o el mouse, se suelta y rebota con física real; un toque la hace girar y muestra el reverso grabado. Se puede cambiar el texto, el color y poner una foto. También: lanyard 3D, gafete, credencial colgante, 3D card badge.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Michroma&display=swap">
 <style>
@@ -62,10 +62,10 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* ---------- datos guardados en este navegador ---------- */
 const COLORS=[['Blanco','#ececee','#0c0c0c'],['Negro','#161617','#f4f4f4'],['Rojo','#c9201f','#fff4ee'],['Azul','#1f46d8','#f2f5ff']];
-const st={text:'YiaCarsu',color:0,photo:'inicial'}; // 'inicial' = la foto incluida en el bloque id="foto"
-try{Object.assign(st,JSON.parse(localStorage.getItem('yiacarsu')||'{}'))}catch(e){}
+const st={text:'Chiquititalulutra',color:0,photo:'inicial'}; // 'inicial' = la foto incluida en el bloque id="foto"
+try{Object.assign(st,JSON.parse(localStorage.getItem('Chiquititalulutra')||'{}'))}catch(e){}
 if(!COLORS[st.color])st.color=0;
-const save=()=>{try{localStorage.setItem('yiacarsu',JSON.stringify(st))}catch(e){}};
+const save=()=>{try{localStorage.setItem('Chiquititalulutra',JSON.stringify(st))}catch(e){}};
 
 /* ---------- escena ---------- */
 R.outputEncoding=T.sRGBEncoding;
